@@ -1,0 +1,13 @@
+name: assistente-dev
+version: 1.0.0
+description: "Agente especializado em auxiliar no desenvolvimento do projeto Fabao"
+
+# Defina o que o seu agente precisa para rodar
+dependencies:
+  apm:
+    # Exemplo: Importa instruções de design do repositório da Anthropic
+    - anthropics/skills/skills/frontend-design
+  mcp:
+    # Exemplo: Configura um servidor MCP de ferramentas úteis para o agente
+    - name: io.github.github/github-mcp-server
+      transport: http
